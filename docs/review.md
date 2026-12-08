@@ -22,3 +22,17 @@ Each supervised portfolio cycle checks open PRs in both repositories. Inspect re
 Initial launch verification is recorded below after execution. No external contribution or production reader outcome is claimed by the synthetic package rehearsal.
 
 Observed October 5, 2026: 27 local tooling tests and repository validation passed. A synthetic template was packed, validated and staged with exact content retained and no commands executed. Hosted run [37383244599](https://github.com/yvlabs/scripture-workshop/actions/runs/37383244599) passed on initial commit 97cb471. This proves tooling checks on a hosted runner, not independent code review or an external contribution. No model credentials, app keys or paid service were added.
+
+## December 8 — collection recovered after inactivity disablement
+
+GitHub reported both Google intake workflows as `disabled_inactivity` during
+supervised review. Both were re-enabled without changing credentials or permissions.
+Manual recovery runs [mission 48106460570](https://github.com/yvlabs/scripture-for-everyone/actions/runs/48106460570)
+and [Workshop 48106385940](https://github.com/yvlabs/scripture-workshop/actions/runs/48106385940)
+succeeded, each reporting `processed:0` and no results. Both PR queues and the
+public receipt listing were empty. No contribution was merged or rejected.
+
+This proves manual recovery, not resumed scheduled execution or fifteen-minute
+latency. The next scheduled runs remain to be observed; repository inactivity
+can interrupt collection again. Daily substantive review still requires the
+desktop app/workstation. No hosted model authentication or new spending enabled.
