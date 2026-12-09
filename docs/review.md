@@ -36,3 +36,13 @@ This proves manual recovery, not resumed scheduled execution or fifteen-minute
 latency. The next scheduled runs remain to be observed; repository inactivity
 can interrupt collection again. Daily substantive review still requires the
 desktop app/workstation. No hosted model authentication or new spending enabled.
+
+## December 9 — scheduled collection recovery observed
+
+Both workflows are active. Scheduled recovery runs
+[mission 48326888962](https://github.com/yvlabs/scripture-for-everyone/actions/runs/48326888962)
+(14:41 UTC) and [Workshop 48327752554](https://github.com/yvlabs/scripture-workshop/actions/runs/48327752554)
+(14:45 UTC) succeeded, each reporting `processed:0` with no results.
+Both PR queues and public receipts were empty. This confirms scheduled execution
+after December 8 recovery, not guaranteed fifteen-minute latency or unattended
+substantive review. Inactivity disablement remains a recurring operating risk.
